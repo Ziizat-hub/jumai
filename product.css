@@ -1,0 +1,151 @@
+
+        /* ================= CSS ================= */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+        }
+        .top-banner {
+            background-color: #ffcccc;
+            color: #000;
+            text-align: center;
+            padding: 10px 0;
+            font-weight: bold;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 50px;
+            background-color: #fff;
+            border-bottom: 1px solid #ddd;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        .star {
+            color: #f57224;
+        }
+        header form {
+            display: flex;
+        }
+        #search-input {
+            padding: 8px;
+            width: 400px;
+            border: 1px solid #ccc;
+            border-radius: 5px 0 0 5px;
+        }
+        #search-btn {
+            padding: 8px 15px;
+            border: none;
+            background-color: #f57224;
+            color: white;
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+        }
+        .main-content {
+            display: flex;
+            padding: 20px 50px;
+            gap: 20px;
+        }
+        /* Sidebar */
+        .categories {
+            width: 200px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 10px;
+        }
+        .categories ul {
+            list-style: none;
+        }
+        .categories li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+        }
+        .categories li:hover {
+            color: #f57224;
+        }
+        /* Content */
+        .content {
+            flex: 1;
+        }
+        /* Carousel styles */
+        .carousel {
+            position: relative;
+            width: 100%;
+            max-width: 700px;
+            margin-bottom: 20px;
+        }
+        #carousel-img {
+            width: 100%;
+            border-radius: 10px;
+            height: 400px;
+            object-fit: cover;
+        }
+        .controls button {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.5);
+            border: none;
+            color: white;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 50%;
+        }
+        #prev { left: 10px; }
+        #next { right: 10px; }
+        #dots {
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+            gap: 10px;
+        }
+        .dot {
+            height: 12px;
+            width: 12px;
+            background-color: #ccc;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+        .dot.active {
+            background-color: #f57224;
+        }
+        /* Products grid */
+        #container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .product {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 10px;
+            width: 200px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .product:hover {
+            transform: scale(1.05);
+        }
+        .product-img {
+            width: 100%;
+            height: 150px;
+            object-fit: contain;
+        }
+        .price {
+            color: #f57224;
+            font-weight: bold;
+        }
+        .prev-price {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 0.9rem;
+        }
+ 
